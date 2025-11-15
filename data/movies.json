@@ -1,0 +1,112 @@
+[
+  {
+    "id": 1,
+    "title": "KGF Chapter 1",
+    "genre": "Action",
+    "rating": 8.5,
+    "year": 2018,
+    "poster": "img/kgf.jpg",
+    "trailer": "https://www.youtube.com/embed/Qah9sSIXJqk",
+    "desc": "Rocky rises from the streets to the throne.",
+    "banner": "img/banners/kgf_chapter_1_banner.jpg"
+  },
+  {
+    "id": 2,
+    "title": "Dangal",
+    "genre": "Drama",
+    "rating": 8.4,
+    "year": 2016,
+    "poster": "img/dangal.jpg",
+    "trailer": "https://www.youtube.com/embed/x_7YlGv9u1g",
+    "desc": "A father's journey to train his daughters into wrestlers.",
+    "banner": "img/banners/dangal_banner.jpg"
+  },
+  {
+    "id": 3,
+    "title": "RRR",
+    "genre": "Action",
+    "rating": 8.0,
+    "year": 2022,
+    "poster": "img/rrr.jpg",
+    "trailer": "https://www.youtube.com/embed/NgBoMJy386M",
+    "desc": "Epic tale of friendship and freedom.",
+    "banner": "img/banners/rrr_banner.jpg"
+  },
+  {
+    "id": 4,
+    "title": "Jawan",
+    "genre": "Thriller",
+    "rating": 7.8,
+    "year": 2023,
+    "poster": "img/jawan.jpg",
+    "trailer": "https://www.youtube.com/embed/COv52Qyctws",
+    "desc": "A thriller with high-octane action.",
+    "banner": "img/banners/jawan_banner.jpg"
+  },
+  {
+    "id": 5,
+    "title": "Krrish 3",
+    "genre": "Sci-Fi",
+    "rating": 6.9,
+    "year": 2013,
+    "poster": "img/krrish3.jpg",
+    "trailer": "https://www.youtube.com/embed/MfyI9N8i2O4",
+    "desc": "Superhero returns to face new threats.",
+    "banner": "img/banners/krrish_3_banner.jpg"
+  },
+  {
+    "id": 6,
+    "title": "Pathaan",
+    "genre": "Action",
+    "rating": 7.0,
+    "year": 2023,
+    "poster": "img/pathaan.jpg",
+    "trailer": "https://www.youtube.com/embed/vqu4z34wENw",
+    "desc": "High-energy spy action.",
+    "banner": "img/banners/pathaan_banner.jpg"
+  },
+  {
+    "id": 7,
+    "title": "War",
+    "genre": "Action",
+    "rating": 7.1,
+    "year": 2019,
+    "poster": "img/war.jpg",
+    "trailer": "https://www.youtube.com/embed/tQ0mzXRk-oM",
+    "desc": "Rival agents on a collision course.",
+    "banner": "img/banners/war_banner.jpg"
+  },
+  {
+    "id": 8,
+    "title": "Bahubali",
+    "genre": "Epic",
+    "rating": 8.2,
+    "year": 2015,
+    "poster": "img/bahubali.jpg",
+    "trailer": "https://www.youtube.com/embed/sOEg_YZQsTI",
+    "desc": "A grand epic of legacy and war.",
+    "banner": "img/banners/bahubali_banner.jpg"
+  },
+  {
+    "id": 9,
+    "title": "3 Idiots",
+    "genre": "Comedy",
+    "rating": 8.4,
+    "year": 2009,
+    "poster": "img/3idiots.jpg",
+    "trailer": "https://www.youtube.com/embed/8h0sBq4Kk0s",
+    "desc": "A funny and touching story of friendship.",
+    "banner": "img/banners/3_idiots_banner.jpg"
+  },
+  {
+    "id": 10,
+    "title": "Swades",
+    "genre": "Drama",
+    "rating": 8.2,
+    "year": 2004,
+    "poster": "img/swades.jpg",
+    "trailer": "https://www.youtube.com/embed/3S2p3u6JpX0",
+    "desc": "An NRI returns to change his village.",
+    "banner": "img/banners/swades_banner.jpg"
+  }
+]

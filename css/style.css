@@ -1,0 +1,272 @@
+:root{
+    --bg:#0b0b0b;
+    --accent:#E50914;
+    --muted:#999;
+}
+
+*{
+    box-sizing:border-box;
+}
+
+body{
+    margin:0;
+    background:var(--bg);
+    color:#fff;
+    font-family:Inter,Arial,Helvetica,sans-serif;
+}
+
+/* HEADER */
+.header{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:12px 36px;
+    position:fixed;
+    top:0;
+    left:0;
+    right:0;
+    z-index:60;
+    backdrop-filter: blur(4px);
+    background:linear-gradient(180deg, rgba(0,0,0,0.7), rgba(0,0,0,0));
+}
+
+.logo{
+    color:var(--accent);
+    font-weight:800;
+    font-size:26px;
+    letter-spacing:2px;
+}
+
+.nav a, .controls a{
+    color:#fff;
+    margin-left:18px;
+    text-decoration:none;
+    font-weight:600;
+}
+
+.search{
+    background:rgba(255,255,255,0.06);
+    border:0;
+    padding:8px 12px;
+    border-radius:6px;
+    color:#fff;
+    min-width:260px;
+}
+
+/* ⭐ BIG NETFLIX HERO (78vh FULL SCREEN) */
+.hero{
+    height:78vh;                     /* HUGE HERO LIKE NETFLIX */
+    background-size:cover;           /* no stretch, clean crop */
+    background-position:center top;  /* shows full banner well */
+    background-repeat:no-repeat;
+    display:flex;
+    align-items:flex-end;
+    padding:60px 6%;                 /* extra spacing like Netflix */
+    margin-top:62px;
+    position:relative;
+}
+
+/* DARK GRADIENT FADE */
+.hero::after{
+    content:'';
+    position:absolute;
+    left:0;
+    right:0;
+    bottom:0;
+    height:55%;
+    background:linear-gradient(180deg, transparent, rgba(0,0,0,1));
+}
+
+.hero-info{
+    z-index:2;
+    max-width:45%;
+}
+
+.hero-title{
+    font-size:56px;
+    font-weight:900;
+    margin:0 0 12px;
+}
+
+.hero-desc{
+    color:#ddd;
+    line-height:1.4;
+    font-size:18px;
+    margin:0 0 16px;
+}
+
+/* BUTTONS */
+.hero .btn{
+    background:var(--accent);
+    border:0;
+    padding:12px 22px;
+    border-radius:6px;
+    font-weight:700;
+    cursor:pointer;
+    margin-right:10px;
+}
+
+.hero .btn.secondary{
+    background:rgba(255,255,255,0.12);
+    color:#fff;
+}
+
+/* MAIN CONTENT */
+.container{
+    padding:24px 6%;
+}
+
+/* ROWS */
+.row{
+    margin-bottom:18px;
+}
+
+.row h3{
+    margin:0 0 12px;
+    font-size:22px;
+}
+
+.row-track{
+    display:flex;
+    gap:12px;
+    overflow:hidden;
+    scroll-behavior:smooth;
+}
+
+/* MOVIE CARDS */
+.card{
+    min-width:200px;
+    background:#111;
+    border-radius:6px;
+    overflow:hidden;
+    flex:0 0 auto;
+    position:relative;
+    transition:0.2s;
+}
+
+.card:hover{
+    transform:scale(1.06);
+}
+
+.card img{
+    width:100%;
+    height:300px;
+    object-fit:cover;
+    display:block;
+}
+
+.card .meta{
+    padding:8px;
+}
+
+.card .meta h4{
+    margin:0;
+    font-size:16px;
+}
+
+/* PROGRESS */
+.card .progress{
+    height:6px;
+    background:#333;
+    margin-top:8px;
+    border-radius:4px;
+    overflow:hidden;
+}
+
+.card .progress > i{
+    display:block;
+    height:100%;
+    background:linear-gradient(90deg,var(--accent),#ff7b7b);
+    width:0%;
+}
+
+/* ARROWS */
+.arrow{
+    position:absolute;
+    top:50%;
+    transform:translateY(-50%);
+    background:rgba(0,0,0,0.5);
+    border:0;
+    color:#fff;
+    width:42px;
+    height:42px;
+    border-radius:50%;
+    cursor:pointer;
+    z-index:5;
+}
+
+.arrow.left{
+    left:6px;
+}
+
+.arrow.right{
+    right:6px;
+}
+
+/* PROFILE + SIGNIN */
+.controls{
+    display:flex;
+    gap:8px;
+    align-items:center;
+}
+
+/* MODALS */
+.modal{
+    position:fixed;
+    left:0;
+    top:0;
+    right:0;
+    bottom:0;
+    background:rgba(0,0,0,0.75);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    z-index:200;
+    padding:20px;
+}
+
+.modal .box{
+    width:100%;
+    max-width:1100px;
+    background:#000;
+    border-radius:8px;
+    overflow:hidden;
+    position:relative;
+}
+
+.close{
+    position:absolute;
+    right:12px;
+    top:12px;
+    background:rgba(255,255,255,0.08);
+    border:0;
+    color:#fff;
+    padding:8px 10px;
+    border-radius:6px;
+    cursor:pointer;
+    z-index:20;
+}
+
+/* FOOTER */
+.footer{
+    padding:40px 6%;
+    color:var(--muted);
+    font-size:14px;
+}
+
+/* RESPONSIVE */
+@media (max-width:900px){
+    .hero{
+        height:60vh;
+        padding:40px 4%;
+    }
+    .hero-title{
+        font-size:34px;
+    }
+    .hero-desc{
+        font-size:16px;
+    }
+    .card img{
+        height:180px;
+    }
+}

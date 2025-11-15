@@ -1,0 +1,32 @@
+<!doctype html>
+<html>
+<head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><title>MovieFlix - Final</title><link rel="stylesheet" href="css/style.css"></head><body>
+  <div class="header">
+    <div class="left"><span class="logo">MOVIEFLIX</span></div>
+    <div class="center"><input id="search" class="search" placeholder="Search movies, shows, genres..."></div>
+    <div class="right controls">
+      <a href="index.html">Home</a>
+      <a href="movies.html">Movies</a>
+      <a href="categories.html">Categories</a>
+      <a href="watchlist.html">My List</a>
+      <button id="profileBtn" class="btn">Profile</button>
+      <button id="signinBtn" class="btn secondary">Sign In</button>
+    </div>
+  </div>
+  <section id="hero" class="hero" style="background-image:url('img/kgf.jpg')">
+    <div class="hero-info">
+      <h1 class="hero-title" id="heroTitle">KGF Chapter 1</h1>
+      <p class="hero-desc" id="heroDesc">A high-octane action drama.</p>
+      <div>
+        <button class="btn" id="playHero">Play</button>
+        <button class="btn secondary" id="infoHero">More Info</button>
+      </div>
+    </div>
+  </section>
+  <div class="container" id="rowsContainer"></div>
+  <div id="modal" class="modal" style="display:none"><div class="box"><button id="closeModal" class="close">Close</button><div style="position:relative;padding-top:56.25%"><iframe id="trailer" style="position:absolute;left:0;top:0;width:100%;height:100%;" src="" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe></div></div></div>
+  <div id="detailModal" class="modal" style="display:none"><div class="box" style="padding:20px;color:#fff"><button id="closeDetail" class="close">Close</button><div id="detailContent"></div></div></div>
+  <div id="profileModal" class="modal" style="display:none"><div class="box" style="padding:20px;color:#fff"><button id="closeProfile" class="close">Close</button><h3>Profile</h3><div id="profileArea"></div><hr/><h4>Preferences</h4><label>Theme: <select id="themeSel"><option value="dark">Dark</option><option value="light">Light</option></select></label></div></div>
+  <footer class="footer">MovieFlix Final — Frontend only demo</footer>
+  <script src="js/main.js"></script>
+</body></html>
